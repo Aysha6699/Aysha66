@@ -1,0 +1,211 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Backgrounds */
+.login-page {
+    background-image: url('bg.login.jpeg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+.dashboard-page{
+    background-image: url('bg.dashboard.jpeg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+.add-expense-page{
+    background-image: url('bg.add-expense.jpeg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+.history-page{
+    background-image: url('bg.history.jpeg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+.profile-page{
+    background-image: url('bg.profile.jpeg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: 350px;
+    margin: auto;
+    margin-top: 100px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* HEADINGS */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* INPUTS */
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #4facfe;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #00c6ff;
+    transform: scale(1.05);
+}
+
+/* NAVIGATION BAR */
+.navbar {
+    background: #fff;
+    padding: 15px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #4facfe;
+}
+
+/* CARDS */
+.card {
+    background: #fff;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+/* ------------------------------ */
+/* 🔥 RESPONSIVE DESIGN (PHONES)  */
+/* ------------------------------ */
+
+@media (max-width: 480px) {
+
+    /* PAGE BACKGROUND should fit mobile screens */
+    .login-page, .dashboard-page, .add-expense-page,
+    .history-page, .profile-page {
+        background-size: cover;
+        background-position: center;
+    }
+
+    /* Container becomes smaller */
+    .container {
+        width: 90%;       
+        margin-top: 40px;
+        padding: 20px;
+    }
+
+    /* Reduce heading size */
+    h2 {
+        font-size: 20px;
+    }
+
+    /* Inputs & buttons adjust */
+    input, select, button {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    /* Navbar becomes stacked */
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .navbar a {
+        font-size: 16px;
+    }
+
+    /* Cards resize */
+    .card {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    /* Table text smaller */
+    th, td {
+        padding: 10px;
+        font-size: 13px;
+    }
+}
+
+/* ------------------------------ */
+/* 🔥 TABLET VIEW (600–900px)     */
+/* ------------------------------ */
+
+@media (max-width: 900px) {
+
+    .container {
+        width: 70%;
+    }
+
+    .navbar {
+        gap: 10px;
+    }
+
+    .card {
+        margin: 15px;
+    }
+}
